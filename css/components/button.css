@@ -1,0 +1,60 @@
+/* Your button CSS file */
+.btn-medium {
+  background-color: white;
+  color: #a7a7a7;
+  border-radius: 28px;
+  border: 1px solid #a7a7a7;
+  padding: 12px 24px;
+  font-weight: 200;
+}
+
+.btn-medium:hover {
+  color:#7f7f7f;
+  border: 1px solid #7f7f7f;
+}
+
+.btn-medium:focus {
+  visibility: visible;
+}
+
+.btn-treehouse {
+  background: #6AD58B;
+  color: white;
+  border-radius: 4px;
+  padding: 12px 24px;
+  font-weight: 800;
+  transition: 0.3s ease;
+}
+
+.btn-treehouse:hover {
+  background-color: #3ac162;
+  opacity: 1 ;
+}
+
+.btn-treehouse:focus {
+  visibility: visible;
+}
+
+.btn-yours {
+  background-image: url("https://images.pexels.com/photos/34413617/pexels-photo-34413617.jpeg");
+  background-size: cover;
+  background-position-y: 62%;
+  color: #efefef;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-weight: 600;
+  font-style: italic;
+  transition: 0.4s ease;
+}
+
+.btn-yours:hover {
+  background-image: url("https://images.pexels.com/photos/34413617/pexels-photo-34413617.jpeg");
+  background-size: cover;
+  background-position-y: 62%;
+  color: #efefef;
+  opacity: 0.6;
+}
+
+.btn-yours:focus {
+  visibility: visible;
+}
